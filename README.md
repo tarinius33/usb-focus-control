@@ -1,4 +1,4 @@
-# USB Focus Control
+# USB Focus Control (usb-foc.us)
 
 **New life for the USB_Focus v.2 telescope focuser.** The original software is gone. This is a free, modern replacement for Windows 10 and 11.
 
